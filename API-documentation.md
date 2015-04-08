@@ -43,11 +43,12 @@ Attribute | Description              | Values
 ### Errors
 Id | Name           | Description                                               | Attributes
 --:|----------------|-----------------------------------------------------------|--------------
- 0 | db             | Database error with mysql message as body                 | `db_errno` – mysql's error number
- 1 | parse          | Some kind of parse error                                  |
- 2 | no_attr        | Attribute not found                                       | `attribute` – attribute, which was not found
- 3 | attr_not_valid | Attribute is not valid (for invalid format – parse error) | `attribute` – attribute, which is invalid<br />`valid` _(not mandatory)_ – the best value of this attribute
- 4 | nothing        | Nothing to show                                           | `name` – what exactly should be shown
+ 1 | runtime        | Runtime error, which should not pop out! Create issue if you see this error | These attributes are not mandatory:<br />`error_id` – id of error, with witch was problem<br />`problem_attrib` – attribute, with which was problem
+ 2 | db             | Database error with mysql message as body                 | `db_errno` – mysql's error number
+ 3 | parse          | Some kind of parse error                                  |
+ 4 | noAttr         | Attribute not found                                       | `attribute` – attribute, which was not found
+ 5 | attrNotValid   | Attribute is not valid (for invalid format – parse error) | `attribute` – attribute, which is invalid<br />`valid` _(not mandatory)_ – the best value of this attribute
+ 6 | nothing        | Nothing to show                                           | `name` – what exactly should be shown
 
 ## 1. Lucky numbers (`lucky`)
 TODO
