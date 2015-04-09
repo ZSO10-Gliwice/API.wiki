@@ -51,4 +51,21 @@ Id | Name           | Description                                               
  6 | nothing        | Nothing to show                                           | `name` – what exactly should be shown
 
 ## 1. Lucky numbers (`lucky`)
-TODO
+Lucky numbers are in Polish _Szczęśliwe Numerki_. Every school day at the beginning of day two numbers are ruffled. People with those numbers in class register, cannot be asked during lessons.
+
+### Input
+Attribute    | Description                                                    | Values
+------------:|----------------------------------------------------------------|------------------
+       range | Return numbers from range of dates (see date attributes below) | `0` or `1`
+        date | If `range` is `0` returns numbers of specific day, otherwise range is from that date until today | Date in format `Y-m-d`
+date1<br />date2 | Only applicable if `range` is `1` – `date1` is range beginning date and `date2` is ending date | Date in format `Y-m-d`
+
+### Output
+  Tag | Description   | Body                             | Attributes
+-----:|---------------|----------------------------------|---------------------------
+lucky | Lucky numbers | Array of integers divided by `,` | `date` – lucky number date
+
+### Errors
+ Id | Name  | Description                          | Attributes
+---:|-------|--------------------------------------|-----------
+  3 | parse | Thrown when date format is not valid | `wrong` – wrong date string<br />`valid` – valid date format
