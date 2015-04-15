@@ -1,5 +1,7 @@
 Documentation of API. Description of possible attributes and outcomes.
 
+Documentation current API version: 0.0.1
+
 # Output format
 On the output is XML file with module-specific or general purpose tags.
 
